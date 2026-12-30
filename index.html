@@ -20,7 +20,7 @@ video{bottom:auto;height:66%}
 </style>
 </head>
 <body>
-<video id="v" src="bouquet_with_music.mp4" playsinline webkit-playsinline preload="auto"></video>
+<video id="v" src="blue.mp4" playsinline webkit-playsinline preload="auto"></video>
 <div id="cap">Каждый символ — для тебя.</div>
 <div id="win"><div id="bar">🔴 🟡 🟢&nbsp; gift.js</div><pre id="code"></pre></div>
 <div id="end"><div style="font-size:56px">💐</div><b>Для тебя</b><div>Пусть этот букет не завянет.</div></div>
@@ -37,7 +37,7 @@ b.onclick = () => {
   v.play().catch(() => { b.style.display = 'block'; });
 };
 v.onended = () => { b.querySelector('span').textContent = '↻ Ещё раз'; b.style.background = 'transparent'; b.style.display = 'block'; b.style.paddingTop = '75vh'; };
-const src = `const bouquet = await load("red_roses");
+const src = `const bouquet = await load("blue_roses");
 const wish = "Для тебя";
 
 function bloom(flower, time) {
